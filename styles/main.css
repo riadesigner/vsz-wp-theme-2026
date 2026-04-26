@@ -1,0 +1,14 @@
+@import "normalize.css";
+@import "variables.css";
+@import "fonts.css";
+@import "theme.css";
+@import "components/menu.css";
+@import "components/index-slider.css";
+@import "components/site-header.css";
+@import "pages/index.css";
+@import "pages/about.css";
+@import "pages/object.css";
+@import "pages/news.css";
+@import "pages/news-item.css";
+
+

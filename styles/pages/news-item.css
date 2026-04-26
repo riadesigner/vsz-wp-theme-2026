@@ -1,0 +1,174 @@
+#news-item-page .news-item {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1.111rem;
+}
+
+#news-item-page .news-item .news-item__img {
+    grid-column: 10 / 13;
+    width: 100%;        
+}
+.news__img { filter: var(--image-filter);transition:.3s;} 
+.news__img:hover{ filter: var(--image-filter-hover); }
+
+#news-item-page .news-item .news-item__info {
+    grid-column: 1 / 10;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 5.556rem 1.111rem;
+}
+
+#news-item-page .news-item .news-item__title-block {
+    grid-column: 1 / 9;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-areas: "title title title title . . date date";
+    gap: 1.111rem;
+    font-size: 1.0rem;
+    font-weight: bold;
+}
+
+#news-item-page .news-item .news-item__title-block .news-item__title {
+    grid-area: title;
+
+}
+
+#news-item-page .news-item .news-item__title-block .news-item__date {
+    grid-area: date;
+    text-align: right;
+}
+
+#news-item-page .news-item .news-item__info article {
+    grid-column: 1 / 8;
+}
+
+#news-item-page .gallery {
+    margin-top: 5.556rem;
+}
+
+
+.prev-next-links{  margin:3rem 0 0 0;    }
+.prev-next-links a:hover{text-decoration: underline;}
+.prev-next-links > p { margin: 0 0 2rem 0;}
+.prev-next-links h2{ 
+    font-weight: 600;
+    font-size: .9rem !important;
+    margin: 1rem 0 1rem 0;  font-size: 1.0rem;padding:0 0 0 50px;
+    background: url('../../assets/icons/arrow-brown-right.svg') no-repeat left 3px/ 40px auto;
+}
+
+
+
+/*
+ --------------- MOBILE
+*/
+
+
+@media screen and (min-width: 769px) {
+    #news-item-page .gallery.slider .slider-item {
+        width: 15.833rem !important;
+        height: 10.833rem !important;
+        margin-right: 1.944rem;
+    }    
+}
+
+#news-item-page .gallery a {
+    width: 100%;
+    height: 100%;
+}
+
+#news-item-page .gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+#news-item-page .arrows{
+    margin-top: 3.889rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3.889rem;
+}
+
+#news-item-page .arrows .arrow{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.389rem;
+
+}
+#news-item-page .arrows .arrow.arrow-left:before {
+    content: '';
+    display: block;
+    background: url("../../assets/icons/arrow-brown.svg") no-repeat center/100% auto;
+    width: 2.6rem;
+    height: 1rem;
+}
+
+#news-item-page .arrows .arrow.arrow-right:after {
+    content: '';
+    display: block;
+    background: url("../../assets/icons/arrow-brown.svg") no-repeat center/100% auto;
+    width: 2.6rem;
+    height: 1rem;
+    transform: rotateY(180deg);
+}
+
+@media screen and (max-width: 768px) {
+    #news-item-page .news-item {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas: "header header header header" "img img img img" "info info info info";
+        gap: 0 1.538rem;
+        margin-bottom: 2.846rem;
+    }
+
+    #news-item-page .news-item .news-item__info {
+        grid-column: 1/ 5;
+        grid-template-columns: repeat(1, 1fr);
+        grid-area: info;
+        margin-top: 0.769rem;
+    }
+
+    #news-item-page .news-item .news-item__title-block {
+        grid-area: header;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, auto);
+        grid-template-areas: "title title title title" "date date date date";
+        grid-column: 1 / 5;
+        font-size: 1rem;
+        margin-bottom: 1.154rem;
+    }
+
+    #news-item-page .news-item .news-item__title-block .news-item__title {
+        font-size: 1.231rem;
+    }
+
+    #news-item-page .news-item .news-item__title-block .news-item__date {
+        text-align: left;
+    }
+
+    #news-item-page .news-item .news-item__img {
+        grid-area: img;
+        grid-column: 1 / 5;
+    }
+
+    #news-item-page .gallery .slider-item{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.538rem;
+        width: 100%;
+    }
+
+    #news-item-page .gallery a {
+        grid-column: span 2;
+        width: 100%;
+        height: auto;
+    }
+
+    #news-item-page .gallery a img {
+        width: 100%;
+
+    }
+}

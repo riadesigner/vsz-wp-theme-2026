@@ -1,0 +1,19 @@
+:root {    
+    --bg-color: rgba(245,242,240,1);      
+    --bg-header: rgba(245,242,240,.8);      
+    --main-color: #3A2A2A;
+    --second-color: #F5F2F0;
+    --dark-brown: #221717;
+    --delimiter-color: #493D3D;
+    font-family: 'Inter', systemui, sans-serif;
+    --font-size: 18px;
+    --border-radius:9px;
+    --image-filter:grayscale(.6) brightness(.9);
+    --image-filter-hover: grayscale(0) brightness(1); ;
+}
+
+@media screen and (max-width: 768px) {
+    :root {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,14 @@
+
+.home header{
+    color:white;
+    background-color: transparent;
+    backdrop-filter:none;    
+}
+
+.home .header-contacts .header-contacts-item__phone{
+    color: white !important;
+}
+
+body.home{
+    background-color: var(--dark-brown);
+}
