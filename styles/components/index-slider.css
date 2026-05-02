@@ -101,9 +101,9 @@
 
     
 .vsz_slider__slide-info{
-    padding:15vw 0 0 0;
+    padding:20vw 0 0 0;
     width: 30%;
-    min-width: 340px;    
+    min-width: 340px;        
 }
 #vsz_slider .vsz_slider__slide .num{
     color:white;
@@ -257,7 +257,7 @@
     #vsz_slider .vsz_slider__slide.shown footer{ opacity: 1; transition:1s .5s; }    
     #vsz_slider .vsz_slider__slide{padding:0;}
     #vsz_slider .vsz_slider__slide .main-image{ width: 100%; height: 40vh; }    
-    .vsz_slider__slide-info { padding: 44vh 10% 30px 4vw; min-width: auto; width: 100%; right: 0; top:0; }
+    .vsz_slider__slide-info { padding: 46vh 10% 30px 4vw; min-width: auto; width: 100%; right: 0; top:0; }
     #vsz_slider .vsz_slider__slide .image-2,
     #vsz_slider .vsz_slider__slide .image-3,
     #vsz_slider .vsz_slider__slide .image-4{display: none;}    
@@ -266,7 +266,7 @@
     #vsz_slider .vsz_slider__slide p{font-size: 1.1rem;}
     .vsz_slider__slide .links{margin: 2rem 0 0 0;}
     .vsz_slider__slide .links a{
-        font-size: 1.1rem;margin:0 .3rem .8rem 0; padding: 9px 35px 10px 12px;;
+        font-size: .9rem;margin:0 .3rem .8rem 0; padding: 9px 35px 10px 12px;;
         background-size: 24px auto;
         background-position: 94% center;    
      }

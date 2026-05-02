@@ -7,8 +7,7 @@
     <div class="image-3 " style="background:url('<?=$slide_image;?>') no-repeat center center/cover;"></div>
     <div class="image-4 " style="background:url('<?=$slide_image;?>') no-repeat center center/cover;"></div>            
     <div class="vsz_slider__slide-info">
-        <div class="vsz_slider__slide-info-main">
-            <div class="num">01</div>
+        <div class="vsz_slider__slide-info-main">            
             <h2>О Компании</h2>
             <p><?php echo get_field('vsz_slide_about_company_description', get_page_by_path('main-slider')->ID);?></p>
         </div>

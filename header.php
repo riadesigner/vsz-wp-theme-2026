@@ -25,10 +25,13 @@
 ?>
 <div class="site-header">
     <a href="/" class="site-header-logo"></a>
-    <div class="site-header-contact">
+    
+    <div class="site-header-contact ">
         <div><span>Отдел продаж:</span><a href="tel:<?=$phone;?>"><?=$phone;?></a></div>
         <div><span>Whatsapp:</span><a href="#"><?=$whatsapp;?></a></div>
     </div>
+
+
     <div class="site-header-menu-button">
         <input type="checkbox" id="menu-toggle">
         <label for="menu-toggle" class="menu-btn" href="#">                    
